@@ -1,0 +1,40 @@
+{
+  "name": "ops-master",
+  "version": "1.2.0",
+  "author": "OpsEngineer",
+  "description": "基于标准化模板的自动化运维排查与报告生成工具。",
+  "entrypoint": "SKILL.md",
+  "commands": [
+    {
+      "name": "generate-report",
+      "description": "分析当前对话上下文并填充故障排查报告模板",
+      "trigger_phrases": [
+        "生成报告",
+        "生成运维报告",
+        "故障复盘",
+        "事故报告",
+        "incident report",
+        "write incident report",
+        "填模板",
+        "记录故障"
+      ]
+    },
+    {
+      "name": "analyze-log",
+      "description": "深度分析日志并给出修复脚本",
+      "trigger_phrases": [
+        "分析日志",
+        "分析这个日志",
+        "排查这个报错",
+        "排查问题",
+        "为什么失败",
+        "why it failed",
+        "fix this error",
+        "帮我看看这个错"
+      ]
+    }
+  ],
+  "storage": {
+    "output_dir": "./reports"
+  }
+}
