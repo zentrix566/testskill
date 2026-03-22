@@ -1,5 +1,6 @@
-# Generated reports
-reports/
+# Generated reports (keep example)
+reports/*
+!reports/incident-20260322.md
 
 # IDE
 .vscode/
